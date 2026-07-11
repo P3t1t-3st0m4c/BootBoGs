@@ -1,0 +1,92 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "identifier": "bootbogs",
+  "name": "BootBoGs",
+  "description": "Framework-agnostic hyperparameter optimization library built on top of Optuna, based on the BootBoGs family of algorithms.",
+  "version": "0.1.0",
+  "softwareVersion": "0.1.0",
+  "developmentStatus": "wip",
+  "applicationCategory": "Machine Learning",
+  "programmingLanguage": [
+    {
+      "@type": "ComputerLanguage",
+      "name": "Python",
+      "version": ">=3.11"
+    }
+  ],
+  "runtimePlatform": "Python 3.11",
+  "operatingSystem": ["Linux", "macOS", "Windows"],
+  "license": "https://spdx.org/licenses/MIT.html",
+  "codeRepository": "https://github.com/P3t1t-3st0m4c/BootBoGs",
+  "issueTracker": "https://github.com/P3t1t-3st0m4c/BootBoGs/issues",
+  "keywords": [
+    "hyperparameter optimization",
+    "Optuna",
+    "bootstrap",
+    "out-of-bag",
+    "TPE",
+    "grid search",
+    "LSTM",
+    "remaining useful life",
+    "predictive maintenance",
+    "NASA C-MAPSS",
+    "imbalanced classification"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Matteo",
+      "familyName": "Vaudour",
+      "email": "matteo.vaudour@viacesi.fr",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "CESI LINEACT"
+      }
+    }
+  ],
+  "maintainer": {
+    "@type": "Person",
+    "givenName": "Matteo",
+    "familyName": "Vaudour",
+    "email": "matteo.vaudour@viacesi.fr"
+  },
+  "softwareRequirements": [
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "numpy",
+      "name": "numpy"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "optuna",
+      "name": "optuna"
+    }
+  ],
+  "referencePublication": [
+    {
+      "@type": "ScholarlyArticle",
+      "name": "BootBOGS: Hands-on optimizing Grid Search in hyperparameter tuning of MLP",
+      "author": [
+        { "@type": "Person", "givenName": "Genane", "familyName": "Youness" },
+        { "@type": "Person", "givenName": "Nu Uyen Thi", "familyName": "Phan" },
+        { "@type": "Person", "givenName": "Benjamin", "familyName": "Cohen Boulakia" }
+      ],
+      "datePublished": "2023",
+      "url": "https://cnam.hal.science/hal-04396690",
+      "identifier": "hal-04396690"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "name": "BootBoGs-TS: Bootstrap-Based Hyperparameter Optimization for LSTM Models in Remaining Useful Life Prediction",
+      "author": [
+        { "@type": "Person", "givenName": "Genane", "familyName": "Youness" },
+        { "@type": "Person", "givenName": "El Hadji Malick", "familyName": "Sy" }
+      ],
+      "datePublished": "2026",
+      "identifier": "10.1007/s44196-026-01344-6",
+      "@id": "https://doi.org/10.1007/s44196-026-01344-6",
+      "url": "https://doi.org/10.1007/s44196-026-01344-6"
+    }
+  ]
+}

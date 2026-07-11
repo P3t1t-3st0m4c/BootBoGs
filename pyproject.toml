@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bootbogs"
+version = "0.1.0"
+description = "Framework-agnostic hyperparameter optimization library built on top of Optuna, based on the BootBoGs family of algorithms."
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Matteo", email = "matteo.vaudour@viacesi.fr" },
+]
+dependencies = [
+    "numpy",
+    "optuna",
+]
+
+[project.optional-dependencies]
+# TensorFlow ships no wheels for Python >= 3.14 -> use Python <= 3.13 for this extra
+tensorflow = ["tensorflow; python_version < '3.14'", "keras"]
+sklearn = ["scikit-learn"]
+pandas = ["pandas"]
+dev = ["pytest", "pandas"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bootbogs"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,10 @@
+# Full environment to run the examples and the test suite.
+# The library itself only needs numpy + optuna; prefer `pip install -e ".[...]"`
+# for a slimmer install (see pyproject.toml extras).
+numpy
+optuna
+pandas
+scikit-learn
+tensorflow
+keras
+pytest
